@@ -72,9 +72,6 @@ python -m auto_house.main
 
 ---
 
-**Создано на Python.**
-
----
 
 # Auto House — Minecraft
 
